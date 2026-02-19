@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/courses/[courseId]/lessons/page": "app/admin/courses/[courseId]/lessons/page.js",
+  "/admin/courses/[courseId]/lessons/[lessonId]/page": "app/admin/courses/[courseId]/lessons/[lessonId]/page.js",
+  "/admin/courses/[id]/page": "app/admin/courses/[id]/page.js",
+  "/auth/page": "app/auth/page.js",
+  "/courses/[id]/lessons/[lessonId]/page": "app/courses/[id]/lessons/[lessonId]/page.js",
+  "/courses/[id]/page": "app/courses/[id]/page.js",
+  "/admin/courses/page": "app/admin/courses/page.js",
+  "/page": "app/page.js"
+}
